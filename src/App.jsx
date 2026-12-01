@@ -5,9 +5,9 @@ function App() {
  return (
 <div className="container py-4 text-center">
 <h1>Giełda podręczników</h1>
-<h4>co znaczy?</h4>
-
+<p>co znaczy?</p>
 </div>
+
 
  ) 
       
