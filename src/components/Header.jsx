@@ -1,9 +1,11 @@
 function Header() {
     return (
-        <div className="container py-4 text-center">
-            <h1>Ogłoszenie</h1>
-        </div>
-    )
+        <header className="container py-4 text-center">
+            <h1>Giełda podręczników</h1>
+            <p>Ogłoszienie</p>
+            
+        </header>
+    );
 }
 
 export default Header;

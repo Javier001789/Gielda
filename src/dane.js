@@ -11,7 +11,7 @@ sprzedane: true
 
 },
 {
-    id: 2 ,
+    id: 2,
     tytul: "matematyka",
     przedmiot: "book",
     klasa: "",
@@ -20,7 +20,7 @@ sprzedane: true
     sprzedane: false
 },
 {
-    id: 2 ,
+    id: 3 ,
     tytul: "geografia",
     przedmiot: "book",
     klasa: "",
@@ -29,7 +29,7 @@ sprzedane: true
     sprzedane: false
 },
 {
-    id: 2 ,
+    id: 4 ,
     tytul: "Polski",
     przedmiot: "book",
     klasa: "",
@@ -38,7 +38,7 @@ sprzedane: true
     sprzedane: false
 },
 {
-id: 2 ,
+id: 5 ,
     tytul: "angel",
     przedmiot: "book",
     klasa: "",
